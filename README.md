@@ -203,10 +203,6 @@ The analysis is implemented in a Jupyter Notebook with documented data-cleaning 
 
 The original dataset is preserved separately from the cleaned dataset so that the analysis can be reproduced from the initial data.
 
-## AI Assistance Disclosure
-
-ChatGPT was used to assist with understanding analytical methods, structuring parts of the Python workflow, and reviewing the presentation of findings. The code was executed and the analytical outputs were reviewed during the project.
-
 ---
 
 **Project:** Student Job Board Application Analysis  
